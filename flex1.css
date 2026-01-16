@@ -1,0 +1,82 @@
+.main{
+    display: flex;
+    border:2px solid black;
+    max-width:800px;
+    height:400px;
+    flex-direction:column;
+}
+.first{
+    flex:1;
+    border:1px solid black;
+    display: flex;
+}
+
+.var{
+    margin:10px;
+    flex:1;
+    border:2px solid rgb(18, 18, 18);
+    
+    
+}
+
+.second{
+    flex:4;
+    border:1px solid black;
+    display: flex;
+    flex-direction:row;
+
+}
+
+.one{
+    flex:1;
+    border:1px solid black;
+    display: flex;
+    flex-direction:column;
+
+}
+
+.A{
+     flex:1;
+    border:1px solid black;
+
+}
+.B{
+     flex:1;
+    border:1px solid black;
+
+}
+.C{
+     flex:1;
+    border:1px solid black;
+
+}
+.two{
+    flex:1;
+    border:1px solid black;
+
+}
+.three{
+    flex:1;
+    border:1px solid black;
+
+}
+.four{
+    flex:1;
+    border:1px solid black;
+    display: flex;
+    flex-direction: column;
+
+}
+.a{
+     flex:1;
+    border:1px solid black;
+}
+.b{
+     flex:1;
+    border:1px solid black;
+}
+.c{
+     flex:1;
+    border:1px solid black;
+}
+ 
